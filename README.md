@@ -216,4 +216,4 @@ To print each frame over serial, define this macro before including the library:
  
 Fabrizio Benatti – 2018
  
-If you use or modify this library, please credit the original author.
+If you use or modify this library, please credit to me and anydream (TurboSPI)
