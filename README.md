@@ -216,5 +216,5 @@ Add your chosen license here (for example, MIT).
  
 ## Author
  
-Fabrizio – 2018
+Fabrizio Benatti – 2018
  
