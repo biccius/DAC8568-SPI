@@ -210,11 +210,10 @@ To print each frame over serial, define this macro before including the library:
  
 - [DAC8568 datasheet – Texas Instruments](https://www.ti.com/product/DAC8568)
  
-## License
- 
-Add your chosen license here (for example, MIT).
+
  
 ## Author
  
 Fabrizio Benatti – 2018
  
+If you use or modify this library, please credit the original author.
