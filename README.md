@@ -22,7 +22,7 @@ This is a library i've made in 2018 for controlling DAC8568 (8-channel, 16-bit S
 
 ## Dependencies 
 
-This library uses **TurboSPI** for fast SPI transfers
+This library uses **TurboSPI** (https://github.com/anydream/TurboSPI)  for fast SPI transfers
  
 ## Wiring
  
